@@ -1,0 +1,691 @@
+{
+  "filename": "12 - AI-Drawing-check-inputs 26th March --- Error Sheet.pdf",
+  "timestamp": "2026-04-03T03:18:56",
+  "score": 0,
+  "grade": "F",
+  "standard_detected": "ISO",
+  "total_errors": 75,
+  "severity_counts": {
+    "HIGH": 15,
+    "MEDIUM": 41,
+    "LOW": 19
+  },
+  "errors": [
+    {
+      "id": 1,
+      "category": "TITLE BLOCK",
+      "severity": "HIGH",
+      "description": "No drawing/DWG number found in title block (ISO 7200 / ASME Y14.1 requirement)",
+      "fix_suggestion": "Add drawing number to the title block.",
+      "confidence": 95,
+      "group": 1
+    },
+    {
+      "id": 2,
+      "category": "TEXT READABILITY",
+      "severity": "LOW",
+      "description": "Text near this area is unclear/unreadable ('3/3...'). Ensure text meets ISO 3098 legibility requirements.",
+      "fix_suggestion": "",
+      "confidence": 60,
+      "group": 0
+    },
+    {
+      "id": 3,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 4,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 5,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 6,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 7,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 8,
+      "category": "DUPLICATE LABEL",
+      "severity": "LOW",
+      "description": "Text 'TYP' appears 6 times. Check if this is intentional or a drafting error.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 8
+    },
+    {
+      "id": 9,
+      "category": "DUPLICATE LABEL",
+      "severity": "LOW",
+      "description": "Text 'TYP_' appears 3 times. Check if this is intentional or a drafting error.",
+      "fix_suggestion": "",
+      "confidence": 60,
+      "group": 9
+    },
+    {
+      "id": 10,
+      "category": "DUPLICATE LABEL",
+      "severity": "LOW",
+      "description": "Text 'not' appears 3 times. Check if this is intentional or a drafting error.",
+      "fix_suggestion": "",
+      "confidence": 60,
+      "group": 1
+    },
+    {
+      "id": 11,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '5595' is not centred on its dimension line (offset ~1644px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~208.8mm toward line centre.",
+      "confidence": 55,
+      "group": 8
+    },
+    {
+      "id": 12,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '4250 TYP.' is not centred on its dimension line (offset ~283px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~35.9mm toward line centre.",
+      "confidence": 65,
+      "group": 10
+    },
+    {
+      "id": 13,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '1550' is not centred on its dimension line (offset ~339px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~43.1mm toward line centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 14,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '1' is not centred on its dimension line (offset ~666px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~84.6mm toward line centre.",
+      "confidence": 55,
+      "group": 12
+    },
+    {
+      "id": 15,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=695px) at (4147,3223) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 16,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=690px) at (1867,877) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 17,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=679px) at (3175,1417) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 18,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=673px) at (4277,1561) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 12
+    },
+    {
+      "id": 19,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=661px) at (4009,2008) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 20,
+      "category": "SHEET NUMBER",
+      "severity": "HIGH",
+      "description": "No sheet number found (e.g. 'Sheet 1 of 1'). Every sheet must include numbering (ISO 7200).",
+      "fix_suggestion": "Add 'Sheet X of Y' to the title block.",
+      "confidence": 95,
+      "group": 1
+    },
+    {
+      "id": 21,
+      "category": "REPEATED LABEL",
+      "severity": "MEDIUM",
+      "description": "'TYP_' repeated 3× in close proximity — possible duplication error.",
+      "fix_suggestion": "Remove duplicate label or rename to make each label unique.",
+      "confidence": 95,
+      "group": 9
+    },
+    {
+      "id": 22,
+      "category": "BOM CROSS-CHECK",
+      "severity": "HIGH",
+      "description": "Balloon number(s) [1, 2, 8, 37, 75, 575, 650, 1000, 1075, 1435, 1550, 2000, 2065, 2825, 4175, 4325, 5510, 5595, 7500] not found in BOM/parts list. Every balloon must reference a BOM item.",
+      "fix_suggestion": "",
+      "confidence": 55,
+      "group": 0
+    },
+    {
+      "id": 23,
+      "category": "BOM CROSS-CHECK",
+      "severity": "MEDIUM",
+      "description": "BOM item(s) [3, 108, 300] not found as balloons on drawing. Every BOM item needs a balloon callout.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 1,
+      "category": "TITLE BLOCK",
+      "severity": "HIGH",
+      "description": "No drawing/DWG number found in title block (ISO 7200 / ASME Y14.1 requirement)",
+      "fix_suggestion": "Add drawing number to the title block.",
+      "confidence": 90,
+      "group": 1
+    },
+    {
+      "id": 2,
+      "category": "DIMENSION FORMAT",
+      "severity": "MEDIUM",
+      "description": "Inconsistent decimal places in dimension '[580.00]' (has 2 decimal places, most dimensions use 3). ISO 129-1 requires consistent decimal notation.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 2
+    },
+    {
+      "id": 3,
+      "category": "DIMENSION FORMAT",
+      "severity": "MEDIUM",
+      "description": "Inconsistent decimal places in dimension '[8060.7890]' (has 4 decimal places, most dimensions use 3). ISO 129-1 requires consistent decimal notation.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 3
+    },
+    {
+      "id": 4,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 5,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 6,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 6
+    },
+    {
+      "id": 7,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 8,
+      "category": "DUPLICATE LABEL",
+      "severity": "LOW",
+      "description": "Text 'DETAIL' appears 4 times. Check if this is intentional or a drafting error.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 9,
+      "category": "DUPLICATE LABEL",
+      "severity": "LOW",
+      "description": "Text 'Case' appears 5 times. Check if this is intentional or a drafting error.",
+      "fix_suggestion": "",
+      "confidence": 60,
+      "group": 0
+    },
+    {
+      "id": 10,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '234' is not centred on its dimension line (offset ~290px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~36.8mm toward line centre.",
+      "confidence": 55,
+      "group": 2
+    },
+    {
+      "id": 11,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '4)' is not centred on its dimension line (offset ~1695px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~215.3mm toward line centre.",
+      "confidence": 55,
+      "group": 0
+    },
+    {
+      "id": 12,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '1234' is not centred on its dimension line (offset ~2416px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~306.8mm toward line centre.",
+      "confidence": 55,
+      "group": 11
+    },
+    {
+      "id": 13,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '40' is not centred on its dimension line (offset ~307px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~39.0mm toward line centre.",
+      "confidence": 55,
+      "group": 0
+    },
+    {
+      "id": 14,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '10' is not centred on its dimension line (offset ~2152px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~273.3mm toward line centre.",
+      "confidence": 65,
+      "group": 1
+    },
+    {
+      "id": 15,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=688px) at (2497,1798) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 13
+    },
+    {
+      "id": 16,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=688px) at (2857,1798) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 13
+    },
+    {
+      "id": 17,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=688px) at (2017,1819) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 18,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=650px) at (3133,1513) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 19,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=629px) at (4411,1177) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 20,
+      "category": "HOLE CENTRE",
+      "severity": "MEDIUM",
+      "description": "Hole at (5681,2455) r=85px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).",
+      "fix_suggestion": "Pick hole dimension from the hole centre point, not the edge.",
+      "confidence": 65,
+      "group": 11
+    },
+    {
+      "id": 21,
+      "category": "HOLE CENTRE",
+      "severity": "MEDIUM",
+      "description": "Hole at (490,2140) r=65px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).",
+      "fix_suggestion": "Pick hole dimension from the hole centre point, not the edge.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 22,
+      "category": "HOLE CENTRE",
+      "severity": "MEDIUM",
+      "description": "Hole at (4364,1756) r=61px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).",
+      "fix_suggestion": "Pick hole dimension from the hole centre point, not the edge.",
+      "confidence": 65,
+      "group": 2
+    },
+    {
+      "id": 23,
+      "category": "TOLERANCE",
+      "severity": "HIGH",
+      "description": "No general tolerance note or ISO 2768 class found in title block. Required per ISO 2768 / ASME Y14.5.",
+      "fix_suggestion": "Add a general tolerance note (e.g., 'ISO 2768-mK') in the title block.",
+      "confidence": 90,
+      "group": 1
+    },
+    {
+      "id": 24,
+      "category": "TOLERANCE",
+      "severity": "HIGH",
+      "description": "13 dimensions found but no tolerance annotations and no general tolerance note. Functional dimensions must have tolerances (ISO 2768 / ASME Y14.5).",
+      "fix_suggestion": "Add a general tolerance note (e.g., 'ISO 2768-mK') in the title block.",
+      "confidence": 90,
+      "group": 18
+    },
+    {
+      "id": 25,
+      "category": "DECIMAL NOTATION",
+      "severity": "MEDIUM",
+      "description": "'580.00' has 2 decimal places; most use 3. Decimal notation must be consistent (ISO 129-1).",
+      "fix_suggestion": "Add trailing zeros to match the most common decimal format.",
+      "confidence": 85,
+      "group": 2
+    },
+    {
+      "id": 26,
+      "category": "DECIMAL NOTATION",
+      "severity": "MEDIUM",
+      "description": "'8060.7890' has 4 decimal places; most use 3. Decimal notation must be consistent (ISO 129-1).",
+      "fix_suggestion": "Add trailing zeros to match the most common decimal format.",
+      "confidence": 85,
+      "group": 3
+    },
+    {
+      "id": 27,
+      "category": "DECIMAL NOTATION",
+      "severity": "HIGH",
+      "description": "Mixed decimal separators ('.' and ',') in same drawing. Use one notation throughout (ISO 129-1).",
+      "fix_suggestion": "Standardise all dimensions to use either '.' or ',' — not both.",
+      "confidence": 90,
+      "group": 18
+    },
+    {
+      "id": 28,
+      "category": "SHEET NUMBER",
+      "severity": "HIGH",
+      "description": "No sheet number found (e.g. 'Sheet 1 of 1'). Every sheet must include numbering (ISO 7200).",
+      "fix_suggestion": "Add 'Sheet X of Y' to the title block.",
+      "confidence": 90,
+      "group": 1
+    },
+    {
+      "id": 29,
+      "category": "BOM CROSS-CHECK",
+      "severity": "HIGH",
+      "description": "Balloon number(s) [234, 564] not found in BOM/parts list. Every balloon must reference a BOM item.",
+      "fix_suggestion": "",
+      "confidence": 55,
+      "group": 18
+    },
+    {
+      "id": 30,
+      "category": "BOM CROSS-CHECK",
+      "severity": "MEDIUM",
+      "description": "BOM item(s) [10, 40, 1234] not found as balloons on drawing. Every BOM item needs a balloon callout.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 1,
+      "category": "TITLE BLOCK",
+      "severity": "HIGH",
+      "description": "No drawing/DWG number found in title block (ISO 7200 / ASME Y14.1 requirement)",
+      "fix_suggestion": "Add drawing number to the title block.",
+      "confidence": 90,
+      "group": 1
+    },
+    {
+      "id": 2,
+      "category": "DIMENSION FORMAT",
+      "severity": "MEDIUM",
+      "description": "Inconsistent decimal places in dimension '15.465' (has 3 decimal places, most dimensions use 2). ISO 129-1 requires consistent decimal notation.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 2
+    },
+    {
+      "id": 3,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 3
+    },
+    {
+      "id": 4,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 4
+    },
+    {
+      "id": 5,
+      "category": "LINE WORK",
+      "severity": "LOW",
+      "description": "Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).",
+      "fix_suggestion": "Close the line gap — ensure lines meet cleanly at intersections.",
+      "confidence": 50,
+      "group": 0
+    },
+    {
+      "id": 6,
+      "category": "DUPLICATE LABEL",
+      "severity": "LOW",
+      "description": "Text 'Case' appears 3 times. Check if this is intentional or a drafting error.",
+      "fix_suggestion": "",
+      "confidence": 60,
+      "group": 6
+    },
+    {
+      "id": 7,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '18.84' is not centred on its dimension line (offset ~2214px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~281.2mm toward line centre.",
+      "confidence": 55,
+      "group": 0
+    },
+    {
+      "id": 8,
+      "category": "DIMENSION ALIGNMENT",
+      "severity": "MEDIUM",
+      "description": "Dimension '15.465' is not centred on its dimension line (offset ~1671px). ISO 129-1 requires centred placement.",
+      "fix_suggestion": "Move dimension text ~212.2mm toward line centre.",
+      "confidence": 55,
+      "group": 2
+    },
+    {
+      "id": 9,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=545px) at (4960,2019) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 8
+    },
+    {
+      "id": 10,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=360px) at (3142,3549) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 9
+    },
+    {
+      "id": 11,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=303px) at (5767,4621) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 0
+    },
+    {
+      "id": 12,
+      "category": "CENTRE LINE",
+      "severity": "MEDIUM",
+      "description": "Circular feature (r=294px) at (4753,2161) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.",
+      "fix_suggestion": "Add centre lines (horizontal + vertical) through the circle centre.",
+      "confidence": 65,
+      "group": 8
+    },
+    {
+      "id": 13,
+      "category": "HOLE CENTRE",
+      "severity": "MEDIUM",
+      "description": "Hole at (3142,3549) r=360px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).",
+      "fix_suggestion": "Pick hole dimension from the hole centre point, not the edge.",
+      "confidence": 65,
+      "group": 9
+    },
+    {
+      "id": 14,
+      "category": "HOLE CENTRE",
+      "severity": "MEDIUM",
+      "description": "Hole at (5767,4621) r=303px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).",
+      "fix_suggestion": "Pick hole dimension from the hole centre point, not the edge.",
+      "confidence": 75,
+      "group": 6
+    },
+    {
+      "id": 15,
+      "category": "HOLE CENTRE",
+      "severity": "MEDIUM",
+      "description": "Hole at (2989,3673) r=169px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).",
+      "fix_suggestion": "Pick hole dimension from the hole centre point, not the edge.",
+      "confidence": 65,
+      "group": 9
+    },
+    {
+      "id": 16,
+      "category": "TOLERANCE",
+      "severity": "HIGH",
+      "description": "No general tolerance note or ISO 2768 class found in title block. Required per ISO 2768 / ASME Y14.5.",
+      "fix_suggestion": "Add a general tolerance note (e.g., 'ISO 2768-mK') in the title block.",
+      "confidence": 90,
+      "group": 1
+    },
+    {
+      "id": 17,
+      "category": "TOLERANCE",
+      "severity": "HIGH",
+      "description": "8 dimensions found but no tolerance annotations and no general tolerance note. Functional dimensions must have tolerances (ISO 2768 / ASME Y14.5).",
+      "fix_suggestion": "Add a general tolerance note (e.g., 'ISO 2768-mK') in the title block.",
+      "confidence": 90,
+      "group": 11
+    },
+    {
+      "id": 18,
+      "category": "DECIMAL NOTATION",
+      "severity": "MEDIUM",
+      "description": "'15.465' has 3 decimal places; most use 2. Decimal notation must be consistent (ISO 129-1).",
+      "fix_suggestion": "Add trailing zeros to match the most common decimal format.",
+      "confidence": 85,
+      "group": 2
+    },
+    {
+      "id": 19,
+      "category": "DECIMAL NOTATION",
+      "severity": "HIGH",
+      "description": "Mixed decimal separators ('.' and ',') in same drawing. Use one notation throughout (ISO 129-1).",
+      "fix_suggestion": "Standardise all dimensions to use either '.' or ',' — not both.",
+      "confidence": 90,
+      "group": 11
+    },
+    {
+      "id": 20,
+      "category": "SHEET NUMBER",
+      "severity": "HIGH",
+      "description": "No sheet number found (e.g. 'Sheet 1 of 1'). Every sheet must include numbering (ISO 7200).",
+      "fix_suggestion": "Add 'Sheet X of Y' to the title block.",
+      "confidence": 90,
+      "group": 1
+    },
+    {
+      "id": 21,
+      "category": "BOM CROSS-CHECK",
+      "severity": "HIGH",
+      "description": "Balloon number(s) [300] not found in BOM/parts list. Every balloon must reference a BOM item.",
+      "fix_suggestion": "",
+      "confidence": 55,
+      "group": 11
+    },
+    {
+      "id": 22,
+      "category": "BOM CROSS-CHECK",
+      "severity": "MEDIUM",
+      "description": "BOM item(s) [8] not found as balloons on drawing. Every BOM item needs a balloon callout.",
+      "fix_suggestion": "",
+      "confidence": 50,
+      "group": 0
+    }
+  ],
+  "dimensions_count": 72
+}

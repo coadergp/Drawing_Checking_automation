@@ -1,0 +1,85 @@
+1. GD&T Validation (Geometric Dimensioning & Tolerancing)
+
+Detect GD&T symbols (flatness, parallelism, concentricity, etc.)
+Validate GD&T frames are complete (symbol + tolerance + datum)
+Check datum references exist and are consistent
+No free tool does this well — paid tools charge $5K+ for it
+2. Automated Ballooning & BOM Cross-Check
+
+Extract balloon numbers from drawing
+Extract BOM/parts list table from title block area
+Cross-check: every balloon has a BOM entry, every BOM item has a balloon
+Flag orphan balloons or missing BOM rows
+3. Revision Cloud / Change Detection
+
+Compare two versions of same drawing (old vs new PDF)
+Auto-detect what changed between revisions
+Highlight additions, deletions, and modifications
+Generate a revision change report
+4. Smart Dimension Extraction to Excel
+
+OCR all dimensions from drawing into a structured table
+Export to Excel/CSV with: dimension value, tolerance, location, page
+Useful for inspection planning — InspectionXpert charges $3K/year for this
+5. Drawing Standard Auto-Detection
+
+Detect if drawing follows ISO, ASME, or BS standard
+Apply the correct rules automatically (e.g., 1st angle vs 3rd angle)
+Flag when drawing mixes standards
+Medium-Term Differentiators
+6. AI-Powered Error Confidence Scoring
+
+Instead of just flagging errors, give a confidence %
+"85% likely E1 error" vs "40% possible E3 issue"
+Let users set a threshold to filter noise
+Train with more data to improve over time
+7. Batch Comparison Mode
+
+Drop a folder of 100+ drawings, get a summary dashboard
+Which drawings have the most errors? Which error types are most common?
+Export summary as Excel report for management review
+8. Surface Finish / Weld Symbol Validation
+
+Detect surface finish symbols (Ra values)
+Validate weld symbols are complete (type, size, process)
+Check they're placed correctly on leader lines
+9. Thread / Fastener Callout Validation
+
+Detect thread callouts (M8x1.25, 1/4-20 UNC, etc.)
+Validate format is correct and consistent
+Cross-check with hole diameters on the drawing
+10. Multi-Language Support
+
+Support drawings in German (DIN), Japanese (JIS), Chinese (GB)
+Detect language from title block and apply correct rules
+OCR in multiple languages simultaneously
+Long-Term Vision (Market Leadership)
+11. Cloud Version with Team Dashboard
+
+Web upload portal (like the web app we built, but hosted)
+Team accounts — track who checked what
+Error trend analytics over time
+API for integration with PLM systems (Teamcenter, Windchill)
+12. CAD Plugin (SolidWorks / AutoCAD / Inventor)
+
+Run checks directly inside the CAD software
+One-click "Check Drawing" button
+Errors highlighted in-place, not on a separate overlay
+Fix suggestions with one click
+13. Compliance Certificate Generation
+
+After checking, generate a formal "Drawing Quality Certificate"
+PDF with company logo, checker name, date, pass/fail
+Meets ISO 9001 documentation requirements
+Auditors love this
+14. Custom Rule Builder
+
+Let companies define their own rules (e.g., "company name must appear in title block", "minimum font size is 3mm")
+Simple config file or UI to add rules without coding
+Per-client rulesets
+15. 3D Model vs 2D Drawing Cross-Check
+
+Import both the 3D STEP file and 2D drawing
+Auto-verify: do the 2D dimensions match the 3D model?
+Flag any dimension that doesn't match the actual geometry
+This is the holy grail — no tool does this well

@@ -1,0 +1,40 @@
+{
+  "rules": [
+    {
+      "id": "CR1",
+      "name": "Company name in title block",
+      "enabled": false,
+      "type": "title_block_contains",
+      "keyword": "YOUR COMPANY NAME",
+      "severity": "HIGH",
+      "description": "Company name not found in title block"
+    },
+    {
+      "id": "CR2",
+      "name": "Minimum text height",
+      "enabled": true,
+      "type": "min_text_height_ratio",
+      "value": 0.004,
+      "severity": "LOW",
+      "description": "Text too small to read"
+    },
+    {
+      "id": "CR3",
+      "name": "Maximum errors per page",
+      "enabled": false,
+      "type": "max_errors_per_page",
+      "value": 50,
+      "severity": "HIGH",
+      "description": "Too many errors on single page - drawing may need redraft"
+    },
+    {
+      "id": "CR4",
+      "name": "Required text in drawing",
+      "enabled": false,
+      "type": "drawing_must_contain",
+      "keyword": "CONFIDENTIAL",
+      "severity": "MEDIUM",
+      "description": "Required text not found anywhere on drawing"
+    }
+  ]
+}

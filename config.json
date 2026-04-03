@@ -1,0 +1,15 @@
+{
+  "min_severity": "LOW",
+  "dark_mode": false,
+  "languages": [
+    "en"
+  ],
+  "email": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender": "",
+    "password": "",
+    "recipients": []
+  }
+}

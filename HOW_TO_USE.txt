@@ -1,0 +1,248 @@
+============================================================
+  DRAWING CHECKING AUTOMATION TOOL
+  Industry-Grade Engineering Drawing Checker
+  Setup & Usage Guide
+============================================================
+
+WHAT THIS TOOL DOES
+-------------------
+Automatically checks engineering drawings for 25+ error
+types based on international standards. Generates annotated
+PDF overlays, text reports, dimension spreadsheets, and
+formal compliance certificates.
+
+  RED    = HIGH severity error
+  ORANGE = MEDIUM severity error
+  BLUE   = LOW severity error
+
+
+============================================================
+  ERROR CATEGORIES
+============================================================
+
+CORE CHECKS:
+  Dimension Alignment   - Dimension text not centred on line
+  Centre Line           - Centre lines missing on holes/shafts
+  View Alignment        - Orthographic views not properly aligned
+  Hole Centre           - Dimensions not picked from hole centre
+  Tolerance             - Missing or wrong tolerance format
+  Balloon               - Numbering gaps, duplicates, missing leaders
+  Decimal Notation      - Inconsistent decimal places or separators
+  Symbol Notation       - Mixed symbols (dia vs DIA), wrong multiply sign
+  Sheet Number          - Missing sheet numbering
+  Repeated Label        - Duplicate view/section/detail labels
+
+GD&T VALIDATION:
+  - Incomplete feature control frames
+  - Missing datum references
+  - Orientation/location GD&T without datums
+  - GD&T symbols without tolerance values
+
+ADVANCED CHECKS:
+  - Surface finish annotation validation (Ra values)
+  - Weld symbol completeness (size, type)
+  - Thread callout validation (M-series, UNC/UNF)
+  - Mixed metric/imperial thread detection
+  - BOM cross-check with balloon numbers
+  - Custom user-defined rules
+
+LEGACY CHECKS:
+  - Title block completeness (7 required fields)
+  - Dimension formatting and overlap
+  - Text readability (size, OCR confidence)
+  - Line quality (gaps, broken lines)
+  - Drawing border / frame detection
+  - View and section label completeness
+
+
+============================================================
+  SUPPORTED INPUT FORMATS
+============================================================
+
+  PDF        - Multi-page engineering drawings
+  PNG / JPG  - Scanned or exported drawing images
+  BMP / TIFF - Bitmap image formats
+  DXF        - AutoCAD Drawing Exchange Format
+  DWG        - AutoCAD native format *
+  DGN        - MicroStation format *
+  STEP / STP - 3D CAD exchange format
+  IGES / IGS - 3D CAD exchange format
+  STL        - 3D mesh format
+
+  * DWG/DGN: Install free ODA File Converter from
+    opendesign.com for best results
+
+
+============================================================
+  OUTPUT (per input file)
+============================================================
+
+  *_checked.pdf       Error overlay on drawing (all pages)
+  *_report.txt        Detailed error list by page
+  *_dimensions.csv    All dimensions extracted (Excel-ready)
+  *_FAI_report.csv    First Article Inspection (AS9102)
+  *_heatmap.pdf       Error density heatmap
+  *_certificate.pdf   Compliance certificate (PASS/FAIL)
+  *_annotations.png   Transparent overlay layer
+  *_results.json      Machine-readable (API/CLI)
+
+  Batch outputs:
+  _BATCH_SUMMARY.csv  All files compared (Excel dashboard)
+  audit_log.json      Full audit trail (ISO 9001 ready)
+
+Each error in the report includes:
+  - Error ID and severity (HIGH/MEDIUM/LOW)
+  - Category (descriptive name)
+  - Description with standards reference
+  - Fix suggestion (actionable)
+  - Confidence score (%)
+
+
+============================================================
+  FIRST TIME SETUP
+============================================================
+
+STEP 1: Install Python
+  - Go to: https://www.python.org/downloads/
+  - Download the latest Python installer
+  - IMPORTANT: Check "Add Python to PATH" during install
+
+STEP 2: Install packages
+  - Double-click: setup.bat
+  - Wait for it to finish (5-10 minutes first time)
+  - Installs: PyMuPDF, OpenCV, EasyOCR, Pillow,
+    ezdxf, matplotlib, trimesh
+
+That's it! Setup is done.
+
+
+============================================================
+  HOW TO USE
+============================================================
+
+STEP 1: Place your drawings
+  - Copy drawing files into: Primary_Drawings folder
+  - Accepts all formats listed above
+
+STEP 2: Run the checker
+  - Double-click: run.bat
+  - Wait 30-60 seconds per page
+  - Do not close the window while running
+
+STEP 3: View results
+  - Open the Error_Overlay folder
+  - For each input file you get 8 output files
+  - Open _checked.pdf in any PDF viewer
+  - Open _dimensions.csv in Excel
+  - Open _certificate.pdf for formal quality status
+
+
+============================================================
+  CUSTOM RULES
+============================================================
+
+Edit custom_rules.json to add your own checks:
+
+  {
+    "rules": [
+      {
+        "id": "CR1",
+        "name": "Company name in title block",
+        "enabled": true,
+        "type": "title_block_contains",
+        "keyword": "ACME ENGINEERING",
+        "severity": "HIGH",
+        "description": "Company name not found in title block"
+      }
+    ]
+  }
+
+Available rule types:
+  title_block_contains  - keyword must appear in title block
+  drawing_must_contain  - keyword must appear anywhere
+  max_errors_per_page   - flag if too many errors
+
+
+============================================================
+  CONFIGURATION
+============================================================
+
+Edit config.json for tool settings:
+
+  min_severity   - "LOW", "MEDIUM", or "HIGH"
+  dark_mode      - true/false for inverted PDFs
+  languages      - ["en"], ["en","de"], etc.
+  email          - auto-send reports (configure SMTP)
+
+
+============================================================
+  TRAINING THE MODEL
+============================================================
+
+  1. Place annotated PDFs in:
+     Training_Data/No_Error_Reference/
+  2. Double-click: train.bat
+  3. The model improves error detection accuracy
+
+
+============================================================
+  FOLDER STRUCTURE
+============================================================
+
+Drawing_Checker_Tool/
+  |-- run.bat               Run the checker
+  |-- setup.bat             First-time setup
+  |-- train.bat             Train the model
+  |-- clear_errors.bat      Clear old results
+  |-- check_drawings.py     Main program
+  |-- advanced_checks.py    Advanced features module
+  |-- train_model.py        Training pipeline
+  |-- custom_rules.json     Your custom rules
+  |-- config.json           Tool settings
+  |-- HOW_TO_USE.txt        This file
+  |-- trained_model/        Pre-trained model
+  |-- Training_Data/        Training samples
+
+
+============================================================
+  TROUBLESHOOTING
+============================================================
+
+"Python is not recognized"
+  - Reinstall Python, check "Add Python to PATH"
+
+"Module not found"
+  - Run setup.bat again
+
+"Cannot convert" CAD file
+  - DXF: setup.bat installs ezdxf
+  - DWG: Install ODA File Converter (free)
+  - STEP/STL: setup.bat installs trimesh
+
+Tool runs slowly
+  - Normal: 30-60 seconds per page
+  - First run downloads OCR models (~100MB)
+
+
+============================================================
+  REQUIREMENTS
+============================================================
+
+  - Windows 10 or 11
+  - Python 3.10 or newer
+  - 4 GB free disk space
+  - Internet (first-time setup only)
+
+No API keys required. Everything runs locally.
+
+
+============================================================
+  STANDARDS REFERENCED
+============================================================
+
+  ISO 128, ISO 129-1, ISO 1101, ISO 2553, ISO 2768,
+  ISO 3098, ISO 5455, ISO 5457, ISO 6433, ISO 7200,
+  ASME Y14.2, ASME Y14.3, ASME Y14.5, ASME Y14.34,
+  AS9102, AWS A2.4, BS 8888
+
+============================================================

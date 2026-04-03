@@ -1,0 +1,2965 @@
+{
+  "version": "1.0",
+  "trained_at": "2026-04-02 18:30:16",
+  "training_summary": {
+    "total_annotations": 72,
+    "total_features": {
+      "E1": 10,
+      "E4": 10,
+      "E3": 3,
+      "E2": 7,
+      "E5": 8,
+      "E6": 10,
+      "E7": 10,
+      "E8": 10,
+      "E9": 10,
+      "E10": 11
+    },
+    "error_codes": {
+      "E1": "Dimension not centre aligned",
+      "E2": "Dimensioned arrow interference",
+      "E3": "Views projection are not aligned",
+      "E4": "Hole centre dimensions are not picked at hole centre",
+      "E5": "No decimal numbers in tolerance value",
+      "E6": "Bubble Case",
+      "E7": "Decimal Case",
+      "E8": "Delimiter Case",
+      "E9": "Sheet Number Missing Case",
+      "E10": "Name Repeated Case"
+    }
+  },
+  "profiles": {
+    "E1": {
+      "code": "E1",
+      "description": "Dimension not centre aligned",
+      "sample_count": 10,
+      "features": {
+        "edge_density": {
+          "mean": 0.0431,
+          "std": 0.0181,
+          "min": 0.025,
+          "max": 0.0712,
+          "median": 0.0352
+        },
+        "num_lines": {
+          "mean": 19.4,
+          "std": 3.0067,
+          "min": 14.0,
+          "max": 24.0,
+          "median": 20.0
+        },
+        "h_lines": {
+          "mean": 6.7,
+          "std": 1.4866,
+          "min": 4.0,
+          "max": 8.0,
+          "median": 7.5
+        },
+        "v_lines": {
+          "mean": 7.6,
+          "std": 2.4166,
+          "min": 4.0,
+          "max": 13.0,
+          "median": 7.5
+        },
+        "d_lines": {
+          "mean": 5.1,
+          "std": 2.3854,
+          "min": 2.0,
+          "max": 9.0,
+          "median": 4.5
+        },
+        "avg_line_length": {
+          "mean": 126.177,
+          "std": 44.2904,
+          "min": 65.75,
+          "max": 194.18,
+          "median": 123.72
+        },
+        "num_circles": {
+          "mean": 2.7,
+          "std": 1.9,
+          "min": 0.0,
+          "max": 5.0,
+          "median": 2.5
+        },
+        "triangular_contours": {
+          "mean": 1.3,
+          "std": 1.6155,
+          "min": 0.0,
+          "max": 4.0,
+          "median": 0.5
+        },
+        "mean_intensity": {
+          "mean": 239.516,
+          "std": 6.4891,
+          "min": 229.54,
+          "max": 246.76,
+          "median": 242.59
+        },
+        "std_intensity": {
+          "mean": 39.478,
+          "std": 6.1497,
+          "min": 32.3,
+          "max": 52.57,
+          "median": 37.365
+        },
+        "aspect_ratio": {
+          "mean": 2.1869,
+          "std": 1.0842,
+          "min": 0.627,
+          "max": 4.357,
+          "median": 1.912
+        },
+        "region_width": {
+          "mean": 420.3,
+          "std": 201.7385,
+          "min": 151.0,
+          "max": 774.0,
+          "median": 397.5
+        },
+        "region_height": {
+          "mean": 215.3,
+          "std": 76.9234,
+          "min": 70.0,
+          "max": 320.0,
+          "median": 241.5
+        },
+        "num_text_regions": {
+          "mean": 1.1,
+          "std": 0.3,
+          "min": 1.0,
+          "max": 2.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E1",
+        "475 TYP_ E1",
+        "E1",
+        "E1, E5",
+        "E1",
+        "E1",
+        "E1",
+        "E1",
+        "E1",
+        "E1"
+      ]
+    },
+    "E4": {
+      "code": "E4",
+      "description": "Hole centre dimensions are not picked at hole centre",
+      "sample_count": 10,
+      "features": {
+        "edge_density": {
+          "mean": 0.0486,
+          "std": 0.0076,
+          "min": 0.0318,
+          "max": 0.0593,
+          "median": 0.049
+        },
+        "num_lines": {
+          "mean": 20.6,
+          "std": 4.5651,
+          "min": 12.0,
+          "max": 28.0,
+          "median": 20.5
+        },
+        "h_lines": {
+          "mean": 7.4,
+          "std": 1.6248,
+          "min": 6.0,
+          "max": 10.0,
+          "median": 6.5
+        },
+        "v_lines": {
+          "mean": 8.1,
+          "std": 3.1129,
+          "min": 4.0,
+          "max": 15.0,
+          "median": 7.5
+        },
+        "d_lines": {
+          "mean": 5.1,
+          "std": 1.578,
+          "min": 2.0,
+          "max": 7.0,
+          "median": 5.5
+        },
+        "avg_line_length": {
+          "mean": 134.69,
+          "std": 62.7123,
+          "min": 67.57,
+          "max": 281.36,
+          "median": 111.51
+        },
+        "num_circles": {
+          "mean": 3.9,
+          "std": 2.0224,
+          "min": 1.0,
+          "max": 8.0,
+          "median": 3.5
+        },
+        "triangular_contours": {
+          "mean": 4.1,
+          "std": 6.6551,
+          "min": 0.0,
+          "max": 20.0,
+          "median": 1.0
+        },
+        "mean_intensity": {
+          "mean": 237.744,
+          "std": 2.6476,
+          "min": 232.62,
+          "max": 243.09,
+          "median": 238.07
+        },
+        "std_intensity": {
+          "mean": 43.691,
+          "std": 3.469,
+          "min": 35.99,
+          "max": 48.13,
+          "median": 44.325
+        },
+        "aspect_ratio": {
+          "mean": 1.7855,
+          "std": 0.6804,
+          "min": 0.909,
+          "max": 3.364,
+          "median": 1.6465
+        },
+        "region_width": {
+          "mean": 347.9,
+          "std": 128.247,
+          "min": 230.0,
+          "max": 656.0,
+          "median": 292.0
+        },
+        "region_height": {
+          "mean": 201.0,
+          "std": 42.7691,
+          "min": 143.0,
+          "max": 307.0,
+          "median": 199.5
+        },
+        "num_text_regions": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E4",
+        "E4",
+        "E4",
+        "E4",
+        "E4",
+        "E4",
+        "E4",
+        "E4",
+        "E4",
+        "E4"
+      ]
+    },
+    "E3": {
+      "code": "E3",
+      "description": "Views projection are not aligned",
+      "sample_count": 3,
+      "features": {
+        "edge_density": {
+          "mean": 0.0275,
+          "std": 0.0096,
+          "min": 0.0145,
+          "max": 0.0373,
+          "median": 0.0308
+        },
+        "num_lines": {
+          "mean": 14.6667,
+          "std": 2.0548,
+          "min": 12.0,
+          "max": 17.0,
+          "median": 15.0
+        },
+        "h_lines": {
+          "mean": 4.6667,
+          "std": 0.9428,
+          "min": 4.0,
+          "max": 6.0,
+          "median": 4.0
+        },
+        "v_lines": {
+          "mean": 3.6667,
+          "std": 0.9428,
+          "min": 3.0,
+          "max": 5.0,
+          "median": 3.0
+        },
+        "d_lines": {
+          "mean": 6.3333,
+          "std": 1.2472,
+          "min": 5.0,
+          "max": 8.0,
+          "median": 6.0
+        },
+        "avg_line_length": {
+          "mean": 129.7767,
+          "std": 37.1185,
+          "min": 86.21,
+          "max": 176.92,
+          "median": 126.2
+        },
+        "num_circles": {
+          "mean": 1.3333,
+          "std": 0.4714,
+          "min": 1.0,
+          "max": 2.0,
+          "median": 1.0
+        },
+        "triangular_contours": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0
+        },
+        "mean_intensity": {
+          "mean": 245.4233,
+          "std": 3.1856,
+          "min": 241.78,
+          "max": 249.54,
+          "median": 244.95
+        },
+        "std_intensity": {
+          "mean": 29.4267,
+          "std": 4.9489,
+          "min": 22.8,
+          "max": 34.69,
+          "median": 30.79
+        },
+        "aspect_ratio": {
+          "mean": 2.2933,
+          "std": 1.0066,
+          "min": 1.473,
+          "max": 3.711,
+          "median": 1.696
+        },
+        "region_width": {
+          "mean": 449.3333,
+          "std": 134.7895,
+          "min": 299.0,
+          "max": 626.0,
+          "median": 423.0
+        },
+        "region_height": {
+          "mean": 228.6667,
+          "std": 105.6735,
+          "min": 114.0,
+          "max": 369.0,
+          "median": 203.0
+        },
+        "num_text_regions": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E3",
+        "E3",
+        "E3"
+      ]
+    },
+    "E2": {
+      "code": "E2",
+      "description": "Dimensioned arrow interference",
+      "sample_count": 7,
+      "features": {
+        "edge_density": {
+          "mean": 0.0499,
+          "std": 0.022,
+          "min": 0.0311,
+          "max": 0.1006,
+          "median": 0.0421
+        },
+        "num_lines": {
+          "mean": 18.1429,
+          "std": 1.2454,
+          "min": 17.0,
+          "max": 20.0,
+          "median": 18.0
+        },
+        "h_lines": {
+          "mean": 8.0,
+          "std": 0.9258,
+          "min": 7.0,
+          "max": 10.0,
+          "median": 8.0
+        },
+        "v_lines": {
+          "mean": 6.7143,
+          "std": 0.8806,
+          "min": 6.0,
+          "max": 8.0,
+          "median": 6.0
+        },
+        "d_lines": {
+          "mean": 3.4286,
+          "std": 1.178,
+          "min": 2.0,
+          "max": 5.0,
+          "median": 3.0
+        },
+        "avg_line_length": {
+          "mean": 103.7686,
+          "std": 21.6999,
+          "min": 79.92,
+          "max": 136.9,
+          "median": 103.67
+        },
+        "num_circles": {
+          "mean": 2.2857,
+          "std": 1.5779,
+          "min": 1.0,
+          "max": 6.0,
+          "median": 2.0
+        },
+        "triangular_contours": {
+          "mean": 1.8571,
+          "std": 2.4744,
+          "min": 0.0,
+          "max": 7.0,
+          "median": 1.0
+        },
+        "mean_intensity": {
+          "mean": 236.5443,
+          "std": 6.9845,
+          "min": 220.27,
+          "max": 242.63,
+          "median": 238.31
+        },
+        "std_intensity": {
+          "mean": 43.0629,
+          "std": 7.9947,
+          "min": 34.08,
+          "max": 60.84,
+          "median": 40.47
+        },
+        "aspect_ratio": {
+          "mean": 2.0067,
+          "std": 0.912,
+          "min": 1.168,
+          "max": 3.792,
+          "median": 1.633
+        },
+        "region_width": {
+          "mean": 324.0,
+          "std": 102.5684,
+          "min": 233.0,
+          "max": 546.0,
+          "median": 271.0
+        },
+        "region_height": {
+          "mean": 180.5714,
+          "std": 59.5024,
+          "min": 89.0,
+          "max": 262.0,
+          "median": 171.0
+        },
+        "num_text_regions": {
+          "mean": 1.1429,
+          "std": 0.3499,
+          "min": 1.0,
+          "max": 2.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.143
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E2",
+        "E2",
+        "E2 134,3",
+        "E2",
+        "E2",
+        "E2",
+        "E2"
+      ]
+    },
+    "E5": {
+      "code": "E5",
+      "description": "No decimal numbers in tolerance value",
+      "sample_count": 8,
+      "features": {
+        "edge_density": {
+          "mean": 0.049,
+          "std": 0.0115,
+          "min": 0.0338,
+          "max": 0.0752,
+          "median": 0.0486
+        },
+        "num_lines": {
+          "mean": 15.75,
+          "std": 2.4875,
+          "min": 12.0,
+          "max": 20.0,
+          "median": 16.0
+        },
+        "h_lines": {
+          "mean": 6.875,
+          "std": 1.2686,
+          "min": 5.0,
+          "max": 9.0,
+          "median": 7.0
+        },
+        "v_lines": {
+          "mean": 4.75,
+          "std": 1.479,
+          "min": 3.0,
+          "max": 8.0,
+          "median": 4.0
+        },
+        "d_lines": {
+          "mean": 4.125,
+          "std": 1.8329,
+          "min": 0.0,
+          "max": 7.0,
+          "median": 4.0
+        },
+        "avg_line_length": {
+          "mean": 115.9775,
+          "std": 37.3111,
+          "min": 68.6,
+          "max": 170.75,
+          "median": 106.095
+        },
+        "num_circles": {
+          "mean": 1.75,
+          "std": 1.479,
+          "min": 0.0,
+          "max": 5.0,
+          "median": 1.0
+        },
+        "triangular_contours": {
+          "mean": 0.125,
+          "std": 0.3307,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.0
+        },
+        "mean_intensity": {
+          "mean": 236.9075,
+          "std": 3.7297,
+          "min": 229.03,
+          "max": 242.94,
+          "median": 237.54
+        },
+        "std_intensity": {
+          "mean": 41.7987,
+          "std": 5.0677,
+          "min": 33.45,
+          "max": 51.69,
+          "median": 40.555
+        },
+        "aspect_ratio": {
+          "mean": 2.7665,
+          "std": 1.7545,
+          "min": 1.213,
+          "max": 6.871,
+          "median": 1.896
+        },
+        "region_width": {
+          "mean": 349.0,
+          "std": 90.4447,
+          "min": 234.0,
+          "max": 481.0,
+          "median": 355.0
+        },
+        "region_height": {
+          "mean": 153.625,
+          "std": 58.0796,
+          "min": 70.0,
+          "max": 259.0,
+          "median": 136.5
+        },
+        "num_text_regions": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E5",
+        "E1, E5",
+        "E5",
+        "E5",
+        "E5",
+        "E5",
+        "E5",
+        "E5"
+      ]
+    },
+    "E6": {
+      "code": "E6",
+      "description": "Bubble Case",
+      "sample_count": 10,
+      "features": {
+        "edge_density": {
+          "mean": 0.0443,
+          "std": 0.0113,
+          "min": 0.0278,
+          "max": 0.071,
+          "median": 0.041
+        },
+        "num_lines": {
+          "mean": 13.6,
+          "std": 2.01,
+          "min": 10.0,
+          "max": 17.0,
+          "median": 13.5
+        },
+        "h_lines": {
+          "mean": 5.1,
+          "std": 1.7578,
+          "min": 4.0,
+          "max": 10.0,
+          "median": 4.5
+        },
+        "v_lines": {
+          "mean": 4.1,
+          "std": 1.3748,
+          "min": 3.0,
+          "max": 7.0,
+          "median": 3.5
+        },
+        "d_lines": {
+          "mean": 4.4,
+          "std": 1.3565,
+          "min": 2.0,
+          "max": 7.0,
+          "median": 5.0
+        },
+        "avg_line_length": {
+          "mean": 122.209,
+          "std": 37.1338,
+          "min": 73.46,
+          "max": 167.72,
+          "median": 122.79
+        },
+        "num_circles": {
+          "mean": 1.2,
+          "std": 0.6,
+          "min": 1.0,
+          "max": 3.0,
+          "median": 1.0
+        },
+        "triangular_contours": {
+          "mean": 0.4,
+          "std": 0.4899,
+          "min": 0.0,
+          "max": 1.0,
+          "median": 0.0
+        },
+        "mean_intensity": {
+          "mean": 238.259,
+          "std": 4.3944,
+          "min": 229.78,
+          "max": 243.63,
+          "median": 239.34
+        },
+        "std_intensity": {
+          "mean": 37.819,
+          "std": 3.5922,
+          "min": 31.86,
+          "max": 44.61,
+          "median": 37.425
+        },
+        "aspect_ratio": {
+          "mean": 2.8261,
+          "std": 0.9496,
+          "min": 1.146,
+          "max": 4.361,
+          "median": 2.537
+        },
+        "region_width": {
+          "mean": 376.0,
+          "std": 85.8033,
+          "min": 227.0,
+          "max": 493.0,
+          "median": 378.0
+        },
+        "region_height": {
+          "mean": 143.6,
+          "std": 39.5201,
+          "min": 72.0,
+          "max": 204.0,
+          "median": 132.0
+        },
+        "num_text_regions": {
+          "mean": 1.0,
+          "std": 0.0,
+          "min": 1.0,
+          "max": 1.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E6",
+        "E6",
+        "E6",
+        "E6",
+        "E6",
+        "E6",
+        "E6",
+        "E6",
+        "E6",
+        "E6"
+      ]
+    },
+    "E7": {
+      "code": "E7",
+      "description": "Decimal Case",
+      "sample_count": 10,
+      "features": {
+        "edge_density": {
+          "mean": 0.0467,
+          "std": 0.0138,
+          "min": 0.0279,
+          "max": 0.0675,
+          "median": 0.041
+        },
+        "num_lines": {
+          "mean": 18.1,
+          "std": 5.3376,
+          "min": 11.0,
+          "max": 26.0,
+          "median": 16.0
+        },
+        "h_lines": {
+          "mean": 7.0,
+          "std": 3.4928,
+          "min": 4.0,
+          "max": 15.0,
+          "median": 6.0
+        },
+        "v_lines": {
+          "mean": 5.0,
+          "std": 2.0976,
+          "min": 3.0,
+          "max": 10.0,
+          "median": 4.0
+        },
+        "d_lines": {
+          "mean": 6.1,
+          "std": 1.5133,
+          "min": 4.0,
+          "max": 9.0,
+          "median": 6.0
+        },
+        "avg_line_length": {
+          "mean": 114.31,
+          "std": 48.2439,
+          "min": 55.81,
+          "max": 181.93,
+          "median": 106.485
+        },
+        "num_circles": {
+          "mean": 2.2,
+          "std": 1.1662,
+          "min": 1.0,
+          "max": 5.0,
+          "median": 2.0
+        },
+        "triangular_contours": {
+          "mean": 0.6,
+          "std": 0.6633,
+          "min": 0.0,
+          "max": 2.0,
+          "median": 0.5
+        },
+        "mean_intensity": {
+          "mean": 237.532,
+          "std": 3.9274,
+          "min": 231.22,
+          "max": 243.66,
+          "median": 237.45
+        },
+        "std_intensity": {
+          "mean": 40.26,
+          "std": 4.6397,
+          "min": 31.59,
+          "max": 46.76,
+          "median": 40.55
+        },
+        "aspect_ratio": {
+          "mean": 2.443,
+          "std": 1.0016,
+          "min": 0.825,
+          "max": 4.778,
+          "median": 2.3925
+        },
+        "region_width": {
+          "mean": 375.3,
+          "std": 132.2241,
+          "min": 151.0,
+          "max": 559.0,
+          "median": 384.5
+        },
+        "region_height": {
+          "mean": 160.7,
+          "std": 35.9111,
+          "min": 88.0,
+          "max": 220.0,
+          "median": 165.5
+        },
+        "num_text_regions": {
+          "mean": 1.1,
+          "std": 0.3,
+          "min": 1.0,
+          "max": 2.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E7, E8",
+        "E7, E8",
+        "E7",
+        "E7",
+        "E7, E8",
+        "E7, E8",
+        "E7",
+        "E7, E8",
+        "E7 E8",
+        "E7, E8"
+      ]
+    },
+    "E8": {
+      "code": "E8",
+      "description": "Delimiter Case",
+      "sample_count": 10,
+      "features": {
+        "edge_density": {
+          "mean": 0.0469,
+          "std": 0.0124,
+          "min": 0.0305,
+          "max": 0.0675,
+          "median": 0.041
+        },
+        "num_lines": {
+          "mean": 18.8,
+          "std": 4.6861,
+          "min": 14.0,
+          "max": 26.0,
+          "median": 16.5
+        },
+        "h_lines": {
+          "mean": 7.4,
+          "std": 3.4699,
+          "min": 4.0,
+          "max": 15.0,
+          "median": 7.5
+        },
+        "v_lines": {
+          "mean": 5.5,
+          "std": 1.9621,
+          "min": 4.0,
+          "max": 10.0,
+          "median": 4.5
+        },
+        "d_lines": {
+          "mean": 5.9,
+          "std": 1.8682,
+          "min": 2.0,
+          "max": 9.0,
+          "median": 6.0
+        },
+        "avg_line_length": {
+          "mean": 112.736,
+          "std": 44.527,
+          "min": 55.81,
+          "max": 183.79,
+          "median": 110.805
+        },
+        "num_circles": {
+          "mean": 2.4,
+          "std": 1.2806,
+          "min": 1.0,
+          "max": 5.0,
+          "median": 2.0
+        },
+        "triangular_contours": {
+          "mean": 0.5,
+          "std": 0.6708,
+          "min": 0.0,
+          "max": 2.0,
+          "median": 0.0
+        },
+        "mean_intensity": {
+          "mean": 237.49,
+          "std": 3.4821,
+          "min": 231.22,
+          "max": 242.05,
+          "median": 237.785
+        },
+        "std_intensity": {
+          "mean": 41.103,
+          "std": 3.6189,
+          "min": 35.87,
+          "max": 46.76,
+          "median": 40.9
+        },
+        "aspect_ratio": {
+          "mean": 2.329,
+          "std": 0.9056,
+          "min": 0.825,
+          "max": 4.474,
+          "median": 2.3255
+        },
+        "region_width": {
+          "mean": 370.3,
+          "std": 115.8456,
+          "min": 151.0,
+          "max": 533.0,
+          "median": 378.0
+        },
+        "region_height": {
+          "mean": 167.6,
+          "std": 38.1921,
+          "min": 78.0,
+          "max": 220.0,
+          "median": 169.5
+        },
+        "num_text_regions": {
+          "mean": 1.1,
+          "std": 0.3,
+          "min": 1.0,
+          "max": 2.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E7, E8",
+        "E8",
+        "E7, E8",
+        "E8",
+        "E7, E8",
+        "E8",
+        "E7, E8",
+        "E7, E8",
+        "E7 E8",
+        "E7, E8"
+      ]
+    },
+    "E9": {
+      "code": "E9",
+      "description": "Sheet Number Missing Case",
+      "sample_count": 10,
+      "features": {
+        "edge_density": {
+          "mean": 0.0391,
+          "std": 0.0083,
+          "min": 0.0273,
+          "max": 0.0543,
+          "median": 0.0372
+        },
+        "num_lines": {
+          "mean": 14.0,
+          "std": 2.3664,
+          "min": 11.0,
+          "max": 19.0,
+          "median": 13.0
+        },
+        "h_lines": {
+          "mean": 5.1,
+          "std": 1.3,
+          "min": 4.0,
+          "max": 7.0,
+          "median": 4.5
+        },
+        "v_lines": {
+          "mean": 4.2,
+          "std": 0.9798,
+          "min": 3.0,
+          "max": 7.0,
+          "median": 4.0
+        },
+        "d_lines": {
+          "mean": 4.7,
+          "std": 2.1932,
+          "min": 1.0,
+          "max": 8.0,
+          "median": 5.0
+        },
+        "avg_line_length": {
+          "mean": 138.165,
+          "std": 36.2202,
+          "min": 83.76,
+          "max": 183.96,
+          "median": 132.66
+        },
+        "num_circles": {
+          "mean": 2.4,
+          "std": 0.6633,
+          "min": 1.0,
+          "max": 3.0,
+          "median": 2.5
+        },
+        "triangular_contours": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0
+        },
+        "mean_intensity": {
+          "mean": 239.393,
+          "std": 3.1156,
+          "min": 234.22,
+          "max": 245.37,
+          "median": 239.845
+        },
+        "std_intensity": {
+          "mean": 38.535,
+          "std": 3.4399,
+          "min": 30.76,
+          "max": 43.47,
+          "median": 39.36
+        },
+        "aspect_ratio": {
+          "mean": 2.3985,
+          "std": 0.9102,
+          "min": 0.796,
+          "max": 4.097,
+          "median": 2.5245
+        },
+        "region_width": {
+          "mean": 418.1,
+          "std": 109.8394,
+          "min": 187.0,
+          "max": 525.0,
+          "median": 457.0
+        },
+        "region_height": {
+          "mean": 188.4,
+          "std": 45.3634,
+          "min": 113.0,
+          "max": 255.0,
+          "median": 189.0
+        },
+        "num_text_regions": {
+          "mean": 1.4,
+          "std": 0.4899,
+          "min": 1.0,
+          "max": 2.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E9, E10",
+        "E9, E1o",
+        "E9, E1o",
+        "E9, E10",
+        "E9, E10",
+        "E9, E10",
+        "E9",
+        "E9 E10",
+        "E9, E10",
+        "E9, E10"
+      ]
+    },
+    "E10": {
+      "code": "E10",
+      "description": "Name Repeated Case",
+      "sample_count": 11,
+      "features": {
+        "edge_density": {
+          "mean": 0.0463,
+          "std": 0.0174,
+          "min": 0.0273,
+          "max": 0.0844,
+          "median": 0.044
+        },
+        "num_lines": {
+          "mean": 13.9091,
+          "std": 1.8807,
+          "min": 11.0,
+          "max": 17.0,
+          "median": 13.0
+        },
+        "h_lines": {
+          "mean": 5.1818,
+          "std": 1.2662,
+          "min": 4.0,
+          "max": 7.0,
+          "median": 5.0
+        },
+        "v_lines": {
+          "mean": 4.1818,
+          "std": 0.936,
+          "min": 3.0,
+          "max": 7.0,
+          "median": 4.0
+        },
+        "d_lines": {
+          "mean": 4.5455,
+          "std": 1.8763,
+          "min": 1.0,
+          "max": 8.0,
+          "median": 5.0
+        },
+        "avg_line_length": {
+          "mean": 131.7427,
+          "std": 40.0313,
+          "min": 68.45,
+          "max": 183.96,
+          "median": 120.08
+        },
+        "num_circles": {
+          "mean": 2.1818,
+          "std": 0.8332,
+          "min": 1.0,
+          "max": 3.0,
+          "median": 2.0
+        },
+        "triangular_contours": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "median": 0.0
+        },
+        "mean_intensity": {
+          "mean": 237.05,
+          "std": 5.5771,
+          "min": 224.68,
+          "max": 245.37,
+          "median": 237.98
+        },
+        "std_intensity": {
+          "mean": 40.3836,
+          "std": 4.5569,
+          "min": 30.76,
+          "max": 48.77,
+          "median": 39.54
+        },
+        "aspect_ratio": {
+          "mean": 2.752,
+          "std": 0.8001,
+          "min": 1.459,
+          "max": 4.097,
+          "median": 2.778
+        },
+        "region_width": {
+          "mean": 413.0909,
+          "std": 99.6215,
+          "min": 250.0,
+          "max": 525.0,
+          "median": 451.0
+        },
+        "region_height": {
+          "mean": 164.0,
+          "std": 57.5784,
+          "min": 75.0,
+          "max": 255.0,
+          "median": 183.0
+        },
+        "num_text_regions": {
+          "mean": 1.3636,
+          "std": 0.481,
+          "min": 1.0,
+          "max": 2.0,
+          "median": 1.0
+        },
+        "has_dimensions": {
+          "true_rate": 1.0
+        },
+        "has_tolerance": {
+          "true_rate": 0.0
+        },
+        "has_diameter": {
+          "true_rate": 0.0
+        },
+        "has_view_label": {
+          "true_rate": 0.0
+        },
+        "has_decimal_point": {
+          "true_rate": 0.0
+        },
+        "has_decimal_comma": {
+          "true_rate": 0.0
+        },
+        "has_sheet_ref": {
+          "true_rate": 0.0
+        }
+      },
+      "sample_texts": [
+        "E9, E10",
+        "E9, E1o",
+        "E9, E1o",
+        "E9, E10",
+        "E9, E10",
+        "E9, E10",
+        "E10",
+        "E10",
+        "E9 E10",
+        "E9, E10",
+        "E9, E10"
+      ]
+    }
+  },
+  "thresholds": {
+    "E1": {
+      "code": "E1",
+      "min_triangular_contours": 0,
+      "dimension_required": true,
+      "min_lines": 7
+    },
+    "E4": {
+      "code": "E4",
+      "min_circles": 1.0,
+      "dimension_required": true,
+      "diameter_rate": 0.0
+    },
+    "E3": {
+      "code": "E3",
+      "view_label_rate": 0.0,
+      "min_lines": 6
+    },
+    "E2": {
+      "code": "E2",
+      "min_edge_density": 0.021769999999999998,
+      "dimension_required": true,
+      "min_triangular_contours": 0
+    },
+    "E5": {
+      "code": "E5",
+      "tolerance_required": false,
+      "dimension_required": true
+    },
+    "E6": {
+      "code": "E6",
+      "min_circles": 1,
+      "typical_circle_radius_min": 5,
+      "typical_circle_radius_max": 50
+    },
+    "E7": {
+      "code": "E7",
+      "decimal_point_rate": 0.0,
+      "decimal_comma_rate": 0.0
+    },
+    "E8": {
+      "code": "E8",
+      "dimension_rate": 1.0,
+      "delimiter_patterns": []
+    },
+    "E9": {
+      "code": "E9",
+      "sheet_ref_rate": 0.0
+    },
+    "E10": {
+      "code": "E10",
+      "view_label_rate": 0.0
+    }
+  },
+  "templates": {
+    "E1": {
+      "avg_intensity_hist": [
+        0.005695,
+        0.001337,
+        0.000659,
+        0.00199,
+        0.000867,
+        0.000928,
+        0.001221,
+        0.001605,
+        0.000171,
+        0.000336,
+        0.001031,
+        0.000262,
+        0.006995,
+        0.002148,
+        0.00061,
+        0.001324,
+        0.000354,
+        0.000836,
+        0.030469,
+        0.002417,
+        0.004041,
+        0.003015,
+        0.004346,
+        0.001404,
+        0.001111,
+        0.004242,
+        0.003308,
+        0.001996,
+        0.003186,
+        0.00343,
+        0.083887,
+        0.82478
+      ],
+      "avg_edge_orient_hist": [
+        0.082657,
+        0.043837,
+        0.225266,
+        0.086564,
+        0.21717,
+        0.044799,
+        0.221772,
+        0.077936
+      ],
+      "avg_region_aspect": 2.191,
+      "num_templates": 10
+    },
+    "E4": {
+      "avg_intensity_hist": [
+        0.00296,
+        0.000818,
+        0.001532,
+        0.002295,
+        0.001715,
+        0.000507,
+        0.003064,
+        0.000604,
+        0.001605,
+        0.003241,
+        0.000293,
+        0.006732,
+        0.002771,
+        0.000848,
+        0.002234,
+        0.002502,
+        0.000671,
+        0.001202,
+        0.031213,
+        0.003046,
+        0.003467,
+        0.002136,
+        0.002094,
+        0.00412,
+        0.005237,
+        0.003589,
+        0.004041,
+        0.004669,
+        0.003876,
+        0.00542,
+        0.09104,
+        0.800458
+      ],
+      "avg_edge_orient_hist": [
+        0.072816,
+        0.04184,
+        0.22872,
+        0.082723,
+        0.21487,
+        0.046666,
+        0.229341,
+        0.083025
+      ],
+      "avg_region_aspect": 1.787,
+      "num_templates": 10
+    },
+    "E3": {
+      "avg_intensity_hist": [
+        0.000814,
+        0.000142,
+        0.002299,
+        0.00057,
+        0.0,
+        2e-05,
+        0.002604,
+        2e-05,
+        0.0,
+        0.0,
+        4.1e-05,
+        0.003682,
+        0.000366,
+        0.000387,
+        0.002502,
+        0.000366,
+        8.1e-05,
+        0.000244,
+        0.023783,
+        0.001567,
+        0.001872,
+        0.001343,
+        0.00059,
+        0.001953,
+        0.001953,
+        0.001973,
+        0.000977,
+        0.001689,
+        0.002462,
+        0.001221,
+        0.05011,
+        0.894368
+      ],
+      "avg_edge_orient_hist": [
+        0.098935,
+        0.070469,
+        0.208981,
+        0.079755,
+        0.202591,
+        0.078231,
+        0.183664,
+        0.077375
+      ],
+      "avg_region_aspect": 2.305,
+      "num_templates": 3
+    },
+    "E2": {
+      "avg_intensity_hist": [
+        0.009818,
+        0.002982,
+        0.000584,
+        0.001535,
+        0.002651,
+        0.001631,
+        0.000331,
+        0.001378,
+        0.000401,
+        0.001569,
+        0.000366,
+        0.005127,
+        0.004961,
+        0.001465,
+        0.000907,
+        0.002625,
+        0.002267,
+        0.001029,
+        0.035906,
+        0.003392,
+        0.001439,
+        0.003191,
+        0.002389,
+        0.002825,
+        0.002345,
+        0.002354,
+        0.004944,
+        0.003435,
+        0.002816,
+        0.004264,
+        0.100228,
+        0.788845
+      ],
+      "avg_edge_orient_hist": [
+        0.082076,
+        0.039906,
+        0.228197,
+        0.085303,
+        0.206392,
+        0.05004,
+        0.229573,
+        0.078514
+      ],
+      "avg_region_aspect": 2.014,
+      "num_templates": 7
+    },
+    "E5": {
+      "avg_intensity_hist": [
+        0.006622,
+        0.000511,
+        0.001312,
+        0.002357,
+        0.001358,
+        0.000298,
+        0.000206,
+        0.001411,
+        0.001343,
+        0.001297,
+        0.000816,
+        0.006248,
+        0.00248,
+        0.000977,
+        0.000946,
+        0.000504,
+        0.000847,
+        0.001076,
+        0.036728,
+        0.00499,
+        0.002541,
+        0.003471,
+        0.002243,
+        0.003708,
+        0.001923,
+        0.00267,
+        0.002617,
+        0.002571,
+        0.003174,
+        0.004608,
+        0.099579,
+        0.798569
+      ],
+      "avg_edge_orient_hist": [
+        0.094039,
+        0.029845,
+        0.232859,
+        0.0779,
+        0.196894,
+        0.041686,
+        0.25054,
+        0.076236
+      ],
+      "avg_region_aspect": 2.769,
+      "num_templates": 8
+    },
+    "E6": {
+      "avg_intensity_hist": [
+        0.001404,
+        0.00058,
+        0.00047,
+        0.000439,
+        0.000421,
+        0.000323,
+        0.000549,
+        0.00033,
+        0.000226,
+        0.001038,
+        0.000964,
+        0.003564,
+        0.005713,
+        0.000568,
+        0.000836,
+        0.001074,
+        0.000421,
+        0.000372,
+        0.036633,
+        0.004272,
+        0.003943,
+        0.002246,
+        0.002185,
+        0.001758,
+        0.002094,
+        0.002393,
+        0.002014,
+        0.003497,
+        0.004004,
+        0.003314,
+        0.114197,
+        0.798157
+      ],
+      "avg_edge_orient_hist": [
+        0.10962,
+        0.037188,
+        0.207455,
+        0.102743,
+        0.204699,
+        0.045074,
+        0.199,
+        0.09422
+      ],
+      "avg_region_aspect": 2.835,
+      "num_templates": 10
+    },
+    "E7": {
+      "avg_intensity_hist": [
+        0.002112,
+        0.00033,
+        0.00061,
+        0.000641,
+        0.000531,
+        0.000165,
+        0.000305,
+        0.000299,
+        0.000952,
+        0.000183,
+        0.000989,
+        0.009753,
+        0.003369,
+        0.000842,
+        0.001874,
+        0.000745,
+        0.000684,
+        0.000439,
+        0.034882,
+        0.003278,
+        0.003271,
+        0.003583,
+        0.002594,
+        0.002472,
+        0.001465,
+        0.002631,
+        0.001941,
+        0.002405,
+        0.002936,
+        0.003748,
+        0.093427,
+        0.816547
+      ],
+      "avg_edge_orient_hist": [
+        0.068843,
+        0.033346,
+        0.240591,
+        0.10906,
+        0.174087,
+        0.04428,
+        0.22582,
+        0.103973
+      ],
+      "avg_region_aspect": 2.45,
+      "num_templates": 10
+    },
+    "E8": {
+      "avg_intensity_hist": [
+        0.002191,
+        0.000433,
+        0.00072,
+        0.00083,
+        0.000476,
+        0.000256,
+        0.000323,
+        0.000372,
+        0.000714,
+        0.000262,
+        0.001007,
+        0.009106,
+        0.004218,
+        0.000909,
+        0.001672,
+        0.000757,
+        0.0008,
+        0.000806,
+        0.03399,
+        0.002905,
+        0.002484,
+        0.004236,
+        0.002454,
+        0.002612,
+        0.001782,
+        0.001947,
+        0.001587,
+        0.002026,
+        0.003442,
+        0.003766,
+        0.088275,
+        0.822638
+      ],
+      "avg_edge_orient_hist": [
+        0.079025,
+        0.043103,
+        0.226666,
+        0.104469,
+        0.189936,
+        0.05354,
+        0.210464,
+        0.092796
+      ],
+      "avg_region_aspect": 2.336,
+      "num_templates": 10
+    },
+    "E9": {
+      "avg_intensity_hist": [
+        0.002216,
+        0.00047,
+        0.000519,
+        0.000281,
+        0.000195,
+        0.000208,
+        0.000104,
+        0.000458,
+        9.2e-05,
+        0.000525,
+        0.000195,
+        0.012915,
+        0.001392,
+        0.000757,
+        0.000629,
+        0.000708,
+        0.000464,
+        0.000806,
+        0.028632,
+        0.002515,
+        0.00235,
+        0.001636,
+        0.002039,
+        0.002435,
+        0.002429,
+        0.001831,
+        0.001764,
+        0.00188,
+        0.001892,
+        0.004675,
+        0.08783,
+        0.835162
+      ],
+      "avg_edge_orient_hist": [
+        0.070387,
+        0.033344,
+        0.208926,
+        0.12532,
+        0.195592,
+        0.047151,
+        0.198658,
+        0.120623
+      ],
+      "avg_region_aspect": 2.408,
+      "num_templates": 10
+    },
+    "E10": {
+      "avg_intensity_hist": [
+        0.002403,
+        0.000566,
+        0.000544,
+        0.000327,
+        0.000155,
+        0.000155,
+        0.000183,
+        0.000239,
+        0.000799,
+        0.000383,
+        0.002153,
+        0.013,
+        0.000899,
+        0.000721,
+        0.00066,
+        0.000638,
+        0.000588,
+        0.000793,
+        0.033475,
+        0.003584,
+        0.00303,
+        0.001931,
+        0.002414,
+        0.002824,
+        0.002464,
+        0.002658,
+        0.002475,
+        0.002108,
+        0.002491,
+        0.005488,
+        0.097934,
+        0.811917
+      ],
+      "avg_edge_orient_hist": [
+        0.07832,
+        0.02952,
+        0.207881,
+        0.118625,
+        0.216006,
+        0.041714,
+        0.192208,
+        0.115726
+      ],
+      "avg_region_aspect": 2.761,
+      "num_templates": 11
+    }
+  },
+  "annotations": [
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 793,
+        "y1": 167,
+        "x2": 1567,
+        "y2": 409
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 2582,
+        "y1": 952,
+        "x2": 3356,
+        "y2": 1195
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 3396,
+        "y1": 1262,
+        "x2": 3831,
+        "y2": 1468
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 4076,
+        "y1": 1028,
+        "x2": 4381,
+        "y2": 1235
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 4431,
+        "y1": 1056,
+        "x2": 4848,
+        "y2": 1247
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E3"
+      ],
+      "content": "E3",
+      "rect": {
+        "x1": 5153,
+        "y1": 488,
+        "x2": 5779,
+        "y2": 857
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 728,
+        "y1": 1058,
+        "x2": 1384,
+        "y2": 1253
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 2103,
+        "y1": 1269,
+        "x2": 2523,
+        "y2": 1460
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E2"
+      ],
+      "content": "E2",
+      "rect": {
+        "x1": 4188,
+        "y1": 1279,
+        "x2": 4734,
+        "y2": 1423
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 5620,
+        "y1": 1282,
+        "x2": 6014,
+        "y2": 1602
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E5"
+      ],
+      "content": "E5",
+      "rect": {
+        "x1": 5776,
+        "y1": 1604,
+        "x2": 6233,
+        "y2": 1720
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1",
+        "E5"
+      ],
+      "content": "E1, E5",
+      "rect": {
+        "x1": 356,
+        "y1": 2387,
+        "x2": 757,
+        "y2": 2646
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E2"
+      ],
+      "content": "E2",
+      "rect": {
+        "x1": 1313,
+        "y1": 2753,
+        "x2": 1619,
+        "y2": 3015
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 2797,
+        "y1": 3273,
+        "x2": 3291,
+        "y2": 3490
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E5"
+      ],
+      "content": "E5",
+      "rect": {
+        "x1": 3548,
+        "y1": 3721,
+        "x2": 3937,
+        "y2": 3922
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E2"
+      ],
+      "content": "E2",
+      "rect": {
+        "x1": 3619,
+        "y1": 2943,
+        "x2": 4011,
+        "y2": 3183
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 5799,
+        "y1": 344,
+        "x2": 6288,
+        "y2": 548
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 5726,
+        "y1": 2518,
+        "x2": 6219,
+        "y2": 2649
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 4339,
+        "y1": 1535,
+        "x2": 4760,
+        "y2": 1701
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E7",
+        "E8"
+      ],
+      "content": "E7, E8",
+      "rect": {
+        "x1": 5771,
+        "y1": 1603,
+        "x2": 6239,
+        "y2": 1762
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E8"
+      ],
+      "content": "E8",
+      "rect": {
+        "x1": 3425,
+        "y1": 1589,
+        "x2": 3958,
+        "y2": 1807
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E7",
+        "E8"
+      ],
+      "content": "E7, E8",
+      "rect": {
+        "x1": 1809,
+        "y1": 2496,
+        "x2": 2296,
+        "y2": 2716
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E7"
+      ],
+      "content": "E7",
+      "rect": {
+        "x1": 4169,
+        "y1": 2299,
+        "x2": 4687,
+        "y2": 2488
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 3047,
+        "y1": 2652,
+        "x2": 3498,
+        "y2": 2816
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 4137,
+        "y1": 3758,
+        "x2": 4644,
+        "y2": 3979
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 5667,
+        "y1": 3846,
+        "x2": 6175,
+        "y2": 4067
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 2281,
+        "y1": 257,
+        "x2": 2711,
+        "y2": 358
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 645,
+        "y1": 1020,
+        "x2": 1081,
+        "y2": 1193
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E7"
+      ],
+      "content": "E7",
+      "rect": {
+        "x1": 493,
+        "y1": 201,
+        "x2": 1052,
+        "y2": 318
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E8"
+      ],
+      "content": "E8",
+      "rect": {
+        "x1": 1779,
+        "y1": 133,
+        "x2": 2186,
+        "y2": 300
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E7",
+        "E8"
+      ],
+      "content": "E7, E8",
+      "rect": {
+        "x1": 2246,
+        "y1": 947,
+        "x2": 2714,
+        "y2": 1129
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 3117,
+        "y1": 2634,
+        "x2": 3642,
+        "y2": 2823
+      }
+    },
+    {
+      "file": "12 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 3395,
+        "y1": 4031,
+        "x2": 3920,
+        "y2": 4220
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 153,
+        "y1": 873,
+        "x2": 410,
+        "y2": 1055
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E3"
+      ],
+      "content": "E3",
+      "rect": {
+        "x1": 165,
+        "y1": 111,
+        "x2": 464,
+        "y2": 314
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E5"
+      ],
+      "content": "E5",
+      "rect": {
+        "x1": 834,
+        "y1": 156,
+        "x2": 1068,
+        "y2": 282
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 1276,
+        "y1": 150,
+        "x2": 1502,
+        "y2": 238
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E2"
+      ],
+      "content": "E2",
+      "rect": {
+        "x1": 1264,
+        "y1": 400,
+        "x2": 1535,
+        "y2": 530
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 941,
+        "y1": 835,
+        "x2": 1195,
+        "y2": 1039
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 388,
+        "y1": 838,
+        "x2": 667,
+        "y2": 1145
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E5"
+      ],
+      "content": "E5",
+      "rect": {
+        "x1": 708,
+        "y1": 1324,
+        "x2": 972,
+        "y2": 1471
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E2"
+      ],
+      "content": "E2",
+      "rect": {
+        "x1": 1211,
+        "y1": 1261,
+        "x2": 1479,
+        "y2": 1489
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E5"
+      ],
+      "content": "E5",
+      "rect": {
+        "x1": 1547,
+        "y1": 680,
+        "x2": 1792,
+        "y2": 882
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 2357,
+        "y1": 863,
+        "x2": 2603,
+        "y2": 1009
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 2795,
+        "y1": 837,
+        "x2": 3032,
+        "y2": 1057
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E2"
+      ],
+      "content": "E2",
+      "rect": {
+        "x1": 2738,
+        "y1": 702,
+        "x2": 2990,
+        "y2": 791
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 3119,
+        "y1": 612,
+        "x2": 3270,
+        "y2": 853
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E2"
+      ],
+      "content": "E2",
+      "rect": {
+        "x1": 2996,
+        "y1": 381,
+        "x2": 3229,
+        "y2": 552
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E5"
+      ],
+      "content": "E5",
+      "rect": {
+        "x1": 2611,
+        "y1": 93,
+        "x2": 3092,
+        "y2": 163
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 2009,
+        "y1": 1438,
+        "x2": 2436,
+        "y2": 1729
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E5"
+      ],
+      "content": "E5",
+      "rect": {
+        "x1": 1933,
+        "y1": 1769,
+        "x2": 2254,
+        "y2": 1877
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E3"
+      ],
+      "content": "E3",
+      "rect": {
+        "x1": 1801,
+        "y1": 2092,
+        "x2": 2224,
+        "y2": 2206
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E1"
+      ],
+      "content": "E1",
+      "rect": {
+        "x1": 2893,
+        "y1": 2143,
+        "x2": 3198,
+        "y2": 2213
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 0,
+      "codes": [
+        "E4"
+      ],
+      "content": "E4",
+      "rect": {
+        "x1": 2645,
+        "y1": 1752,
+        "x2": 2875,
+        "y2": 1895
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 2357,
+        "y1": 1442,
+        "x2": 2692,
+        "y2": 1574
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E8"
+      ],
+      "content": "E8",
+      "rect": {
+        "x1": 2176,
+        "y1": 119,
+        "x2": 2525,
+        "y2": 197
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E7",
+        "E8"
+      ],
+      "content": "E7, E8",
+      "rect": {
+        "x1": 1283,
+        "y1": 424,
+        "x2": 1551,
+        "y2": 574
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E7"
+      ],
+      "content": "E7",
+      "rect": {
+        "x1": 796,
+        "y1": 1434,
+        "x2": 1058,
+        "y2": 1522
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E7",
+        "E8"
+      ],
+      "content": "E7, E8",
+      "rect": {
+        "x1": 1459,
+        "y1": 1503,
+        "x2": 1610,
+        "y2": 1686
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E7",
+        "E8"
+      ],
+      "content": "E7, E8",
+      "rect": {
+        "x1": 814,
+        "y1": 2000,
+        "x2": 1115,
+        "y2": 2172
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 1124,
+        "y1": 1233,
+        "x2": 1493,
+        "y2": 1347
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E10"
+      ],
+      "content": "E10",
+      "rect": {
+        "x1": 164,
+        "y1": 2123,
+        "x2": 464,
+        "y2": 2203
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E10"
+      ],
+      "content": "E10",
+      "rect": {
+        "x1": 1584,
+        "y1": 2133,
+        "x2": 1834,
+        "y2": 2208
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 1,
+      "codes": [
+        "E9"
+      ],
+      "content": "E9",
+      "rect": {
+        "x1": 2816,
+        "y1": 838,
+        "x2": 3003,
+        "y2": 1073
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 1120,
+        "y1": 146,
+        "x2": 1455,
+        "y2": 278
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 1137,
+        "y1": 703,
+        "x2": 1417,
+        "y2": 830
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 182,
+        "y1": 455,
+        "x2": 409,
+        "y2": 653
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E6"
+      ],
+      "content": "E6",
+      "rect": {
+        "x1": 176,
+        "y1": 135,
+        "x2": 490,
+        "y2": 207
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E7",
+        "E8"
+      ],
+      "content": "E7, E8",
+      "rect": {
+        "x1": 2757,
+        "y1": 784,
+        "x2": 3028,
+        "y2": 931
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 2207,
+        "y1": 1319,
+        "x2": 2579,
+        "y2": 1574
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 1249,
+        "y1": 2060,
+        "x2": 1712,
+        "y2": 2173
+      }
+    },
+    {
+      "file": "13 - AI-Drawing-check-inputs 26th March --- Commented Sheet.pdf",
+      "page": 2,
+      "codes": [
+        "E9",
+        "E10"
+      ],
+      "content": "E9, E10",
+      "rect": {
+        "x1": 502,
+        "y1": 2023,
+        "x2": 776,
+        "y2": 2206
+      }
+    }
+  ]
+}

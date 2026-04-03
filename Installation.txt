@@ -1,0 +1,26 @@
+Steps for a new user:
+Unzip Drawing_Checker_Tool.zip to any folder
+Install Python from python.org (check "Add to PATH")
+Double-click setup.bat — installs all packages, creates Primary_Drawings folder
+Drop drawings into Primary_Drawings folder
+Double-click run.bat — results appear in Error_Overlay folder
+
+
+
+
+You'll get for each file:
+
+_checked.pdf — drawing with errors marked
+_report.txt — error list with fix suggestions
+_dimensions.csv — open in Excel
+_FAI_report.csv — inspection report
+_heatmap.pdf — error density map
+_certificate.pdf — PASS/FAIL certificate
+_annotations.png — transparent overlay
+_results.json — for automation/API
+Plus _BATCH_SUMMARY.csv for all files and audit_log.json for audit trail.
+
+Optional config (edit these files in the tool folder):
+
+config.json — set severity filter, dark mode, email, OCR languages
+custom_rules.json — add your company-specific rules

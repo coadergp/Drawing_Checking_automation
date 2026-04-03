@@ -1,0 +1,374 @@
+DRAWING CHECK REPORT
+============================================================
+File: 14 - AI-Drawing-check-inputs 26th March --- Error Sheet
+Date: 2026-04-03 03:23:40
+Pages: 3
+============================================================
+
+Total Errors: 70
+  HIGH:   16
+  MEDIUM: 38
+  LOW:    16
+
+============================================================
+  PAGE 1
+============================================================
+
+Error #1 [HIGH]
+  Category:    TITLE BLOCK
+  Description: No drawing/DWG number found in title block (ISO 7200 / ASME Y14.1 requirement)
+------------------------------------------------------------
+
+Error #2 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #3 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #4 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #5 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #6 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #7 [LOW]
+  Category:    DUPLICATE LABEL
+  Description: Text '+1,5' appears 3 times. Check if this is intentional or a drafting error.
+------------------------------------------------------------
+
+Error #8 [LOW]
+  Category:    DUPLICATE LABEL
+  Description: Text 'not' appears 3 times. Check if this is intentional or a drafting error.
+------------------------------------------------------------
+
+Error #9 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '30' is not centred on its dimension line (offset ~390px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #10 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '2,5' is not centred on its dimension line (offset ~211px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #11 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '55' is not centred on its dimension line (offset ~269px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #12 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '55' is not centred on its dimension line (offset ~216px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #13 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '100' is not centred on its dimension line (offset ~368px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #14 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=489px) at (3148,1957) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #15 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=486px) at (3145,2611) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #16 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=482px) at (3713,2671) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #17 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=481px) at (583,997) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #18 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=481px) at (1223,997) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #19 [HIGH]
+  Category:    TOLERANCE
+  Description: No general tolerance note or ISO 2768 class found in title block. Required per ISO 2768 / ASME Y14.5.
+------------------------------------------------------------
+
+Error #20 [HIGH]
+  Category:    TOLERANCE
+  Description: 33 dimensions found but no tolerance annotations and no general tolerance note. Functional dimensions must have tolerances (ISO 2768 / ASME Y14.5).
+------------------------------------------------------------
+
+Error #21 [HIGH]
+  Category:    SHEET NUMBER
+  Description: No sheet number found (e.g. 'Sheet 1 of 1'). Every sheet must include numbering (ISO 7200).
+------------------------------------------------------------
+
+Error #22 [HIGH]
+  Category:    BOM CROSS-CHECK
+  Description: Balloon number(s) [1, 3, 4, 12, 55, 125] not found in BOM/parts list. Every balloon must reference a BOM item.
+------------------------------------------------------------
+
+Error #23 [MEDIUM]
+  Category:    BOM CROSS-CHECK
+  Description: BOM item(s) [10, 25, 100, 120] not found as balloons on drawing. Every BOM item needs a balloon callout.
+------------------------------------------------------------
+
+============================================================
+  PAGE 2
+============================================================
+
+Error #1 [HIGH]
+  Category:    TITLE BLOCK
+  Description: No drawing/DWG number found in title block (ISO 7200 / ASME Y14.1 requirement)
+------------------------------------------------------------
+
+Error #2 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #3 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #4 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #5 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #6 [LOW]
+  Category:    DUPLICATE LABEL
+  Description: Text 'Case' appears 5 times. Check if this is intentional or a drafting error.
+------------------------------------------------------------
+
+Error #7 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '0' is not centred on its dimension line (offset ~1374px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #8 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '12' is not centred on its dimension line (offset ~2116px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #9 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension 'E1o' is not centred on its dimension line (offset ~1448px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #10 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension 'A2' is not centred on its dimension line (offset ~2116px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #11 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=474px) at (3254,1760) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #12 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=473px) at (1069,1261) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #13 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=349px) at (2816,1412) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #14 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=338px) at (3395,1269) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #15 [MEDIUM]
+  Category:    HOLE CENTRE
+  Description: Hole at (1028,511) r=195px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).
+------------------------------------------------------------
+
+Error #16 [MEDIUM]
+  Category:    HOLE CENTRE
+  Description: Hole at (1727,1641) r=53px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).
+------------------------------------------------------------
+
+Error #17 [HIGH]
+  Category:    TOLERANCE
+  Description: No general tolerance note or ISO 2768 class found in title block. Required per ISO 2768 / ASME Y14.5.
+------------------------------------------------------------
+
+Error #18 [HIGH]
+  Category:    TOLERANCE
+  Description: 12 dimensions found but no tolerance annotations and no general tolerance note. Functional dimensions must have tolerances (ISO 2768 / ASME Y14.5).
+------------------------------------------------------------
+
+Error #19 [HIGH]
+  Category:    DECIMAL NOTATION
+  Description: Mixed decimal separators ('.' and ',') in same drawing. Use one notation throughout (ISO 129-1).
+------------------------------------------------------------
+
+Error #20 [HIGH]
+  Category:    SHEET NUMBER
+  Description: No sheet number found (e.g. 'Sheet 1 of 1'). Every sheet must include numbering (ISO 7200).
+------------------------------------------------------------
+
+Error #21 [HIGH]
+  Category:    BOM CROSS-CHECK
+  Description: Balloon number(s) [98, 265] not found in BOM/parts list. Every balloon must reference a BOM item.
+------------------------------------------------------------
+
+Error #22 [MEDIUM]
+  Category:    BOM CROSS-CHECK
+  Description: BOM item(s) [0, 12] not found as balloons on drawing. Every BOM item needs a balloon callout.
+------------------------------------------------------------
+
+============================================================
+  PAGE 3
+============================================================
+
+Error #1 [HIGH]
+  Category:    TITLE BLOCK
+  Description: No drawing/DWG number found in title block (ISO 7200 / ASME Y14.1 requirement)
+------------------------------------------------------------
+
+Error #2 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #3 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #4 [LOW]
+  Category:    LINE WORK
+  Description: Possible line gap or broken line detected. Lines should meet cleanly at intersections (ISO 128-20).
+------------------------------------------------------------
+
+Error #5 [LOW]
+  Category:    DUPLICATE LABEL
+  Description: Text 'Case' appears 5 times. Check if this is intentional or a drafting error.
+------------------------------------------------------------
+
+Error #6 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '0' is not centred on its dimension line (offset ~1374px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #7 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '12' is not centred on its dimension line (offset ~2118px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #8 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '1]' is not centred on its dimension line (offset ~211px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #9 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '3' is not centred on its dimension line (offset ~232px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #10 [MEDIUM]
+  Category:    DIMENSION ALIGNMENT
+  Description: Dimension '(B2,SH2)' is not centred on its dimension line (offset ~268px). ISO 129-1 requires centred placement.
+------------------------------------------------------------
+
+Error #11 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=495px) at (649,1843) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #12 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=490px) at (1411,1939) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #13 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=486px) at (1757,2783) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #14 [MEDIUM]
+  Category:    CENTRE LINE
+  Description: Circular feature (r=473px) at (587,2159) appears to lack centre lines / centre mark. Required per ISO 128-20 / ASME Y14.2.
+------------------------------------------------------------
+
+Error #15 [MEDIUM]
+  Category:    HOLE CENTRE
+  Description: Hole at (778,2446) r=260px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).
+------------------------------------------------------------
+
+Error #16 [MEDIUM]
+  Category:    HOLE CENTRE
+  Description: Hole at (1227,2571) r=244px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).
+------------------------------------------------------------
+
+Error #17 [MEDIUM]
+  Category:    HOLE CENTRE
+  Description: Hole at (3341,944) r=61px — no dimension line appears to originate at its centre. Pick dimensions from hole centre (ISO 129-1).
+------------------------------------------------------------
+
+Error #18 [HIGH]
+  Category:    TOLERANCE
+  Description: No general tolerance note or ISO 2768 class found in title block. Required per ISO 2768 / ASME Y14.5.
+------------------------------------------------------------
+
+Error #19 [HIGH]
+  Category:    TOLERANCE
+  Description: 15 dimensions found but no tolerance annotations and no general tolerance note. Functional dimensions must have tolerances (ISO 2768 / ASME Y14.5).
+------------------------------------------------------------
+
+Error #20 [MEDIUM]
+  Category:    DECIMAL NOTATION
+  Description: '55.00' has 2 decimal places; most use 3. Decimal notation must be consistent (ISO 129-1).
+------------------------------------------------------------
+
+Error #21 [MEDIUM]
+  Category:    DECIMAL NOTATION
+  Description: '55.0001' has 4 decimal places; most use 3. Decimal notation must be consistent (ISO 129-1).
+------------------------------------------------------------
+
+Error #22 [MEDIUM]
+  Category:    DECIMAL NOTATION
+  Description: '0.9843' has 4 decimal places; most use 3. Decimal notation must be consistent (ISO 129-1).
+------------------------------------------------------------
+
+Error #23 [HIGH]
+  Category:    SHEET NUMBER
+  Description: No sheet number found (e.g. 'Sheet 1 of 1'). Every sheet must include numbering (ISO 7200).
+------------------------------------------------------------
+
+Error #24 [HIGH]
+  Category:    BOM CROSS-CHECK
+  Description: Balloon number(s) [5] not found in BOM/parts list. Every balloon must reference a BOM item.
+------------------------------------------------------------
+
+Error #25 [MEDIUM]
+  Category:    BOM CROSS-CHECK
+  Description: BOM item(s) [0, 6, 12, 54, 654, 4558] not found as balloons on drawing. Every BOM item needs a balloon callout.
+------------------------------------------------------------
+
